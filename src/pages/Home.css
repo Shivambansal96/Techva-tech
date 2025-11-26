@@ -1,0 +1,315 @@
+.home-hero {
+  background: linear-gradient(135deg, #1a1778 0%, #673de6 100%);
+  color: #fff;
+  text-align: center;
+  padding: 4rem 0 2.5rem 0;
+}
+
+.home-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+}
+
+.home-desc {
+  max-width: 700px;
+  margin: 1.5rem auto 0 auto;
+  font-size: 1.18rem;
+}
+
+.home-facts {
+  background: #ede7fb;
+  padding: 2rem 0;
+}
+
+.home-facts-row {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 3rem;
+}
+
+.fact-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(103,61,230,0.06);
+  padding: 2.2rem 2rem;
+  min-width: 180px;
+  text-align: center;
+}
+
+.fact-value {
+  color: #5025d1;
+  font-size: 2.3rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.fact-label {
+  color: #36344d;
+  font-size: 1.07rem;
+  font-weight: 600;
+}
+
+.home-why {
+  background: linear-gradient(135deg, #1a1778 0%, #673de6 100%);
+  padding: 4rem 0 3rem 0;
+}
+
+.section-title {
+  text-align: center;
+  color: #fff;
+  font-size: 2.3rem;
+  margin-bottom: 0.6em;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: #fff;
+  font-size: 1.15rem;
+  margin-bottom: 2.8em;
+}
+
+.why-image-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2.3rem;
+  justify-content: center;
+}
+
+.why-image-card {
+  background: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: box-shadow 0.21s, transform 0.15s;
+}
+
+.why-image-card:hover {
+  transform: translateY(-6px) scale(1.016);
+  box-shadow: 0 14px 40px rgba(103,61,230,0.14);
+}
+
+.why-image-card-img {
+  width: 100%;
+  max-height: 220px;
+  object-fit: cover;
+  border-top-left-radius: 18px;
+  border-top-right-radius: 18px;
+  display: block;
+}
+
+.why-image-card-text {
+  padding: 1.5rem 1.2rem;
+  width: 100%;
+  background: #fff;
+}
+
+.why-image-card-text h4 {
+  color: #1a1778;
+  font-weight: 700;
+  margin-bottom: 10px;
+  font-size: 1.18em;
+}
+
+.why-image-card-text p {
+  color: #36344d;
+  font-size: 1.07em;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* HERO AREA */
+.home-hero {
+  position: relative;
+  min-height: 430px;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  overflow: hidden;
+}
+.home-hero-bg {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  object-fit: cover;
+  z-index: 1;
+  filter: brightness(0.55);
+}
+.home-hero-overlay {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  background: rgba(26,23,120,0.12);
+  height: 100%;
+  min-height: 430px;
+}
+.home-title {
+  font-size: 2.8rem;
+  color: #fff;
+  font-weight: 900;
+  margin-bottom: 12px;
+}
+.home-subtitle {
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 2.2rem;
+}
+.home-features-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2.2rem;
+}
+.feature-card {
+  background: rgba(26,23,120,0.18);
+  border-radius: 18px;
+  color: #fff;
+  padding: 1.6rem 2.2rem;
+  min-width: 220px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.feature-card-heading {
+  font-weight: 600;
+  font-size: 1.13em;
+  margin-bottom: 6px;
+}
+.feature-card-desc {
+  font-size: 1em;
+  opacity: 0.93;
+}
+
+/* ABOUT BLOCK */
+.home-about {
+  background: linear-gradient(135deg, #1a1778 0%, #673de6 100%);
+  color: #fff;
+  padding: 3.5rem 0 3rem 0;
+}
+.home-about-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2.5rem;
+  align-items: center;
+  justify-content: space-between;
+}
+.home-about-text {
+  flex: 0 0 370px;
+  max-width: 470px;
+}
+.home-about-text h2 {
+  font-size: 2.1rem;
+  margin-bottom: 12px;
+}
+.home-about-text p {
+  font-size: 1.11rem;
+}
+.home-about-img-wrap {
+  position: relative;
+  flex: 1 1 350px;
+}
+.home-about-img {
+  width: 94%;
+  max-width: 460px;
+  border-radius: 32px 32px 0 0 / 54px 54px 0 0;
+  display: block;
+  box-shadow: 0 10px 32px rgba(103,61,230,0.13);
+}
+.home-about-statbox {
+  display: flex;
+  gap: 2.5rem;
+  background: #fff;
+  color: #1a1778;
+  border-radius: 0 0 24px 24px;
+  padding: 1.3rem 2.3rem;
+  position: absolute;
+  left: 4%; bottom: 0;
+  min-width: 320px;
+  box-shadow: 0 2px 14px rgba(0,0,0,0.09);
+}
+.home-about-statbox h3 {
+  font-size: 2.2rem; font-weight: 900; margin: 0;
+}
+.home-about-statbox p {
+  font-weight: 600; margin: 0; color: #36344d; font-size: 1.08rem;
+}
+
+/* WHY CHOOSE TECHVA BLOCK */
+.home-why {
+  background: linear-gradient(135deg, #1a1778 0%, #673de6 100%);
+  padding: 4rem 0 3rem 0;
+}
+.home-why-title {
+  text-align: center;
+  color: #fff;
+  font-size: 2.3rem;
+  margin-bottom: 0.6em;
+}
+.home-why-desc {
+  text-align: center;
+  color: #fff;
+  font-size: 1.15rem;
+  margin-bottom: 2.8rem;
+}
+.why-image-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2.3rem;
+  justify-content: center;
+}
+.why-image-card {
+  background: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.07);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: box-shadow 0.21s, transform 0.15s;
+}
+.why-image-card:hover {
+  transform: translateY(-6px) scale(1.016);
+  box-shadow: 0 14px 40px rgba(103,61,230,0.14);
+}
+.why-image-card-img {
+  width: 100%;
+  max-height: 220px;
+  object-fit: cover;
+}
+.why-image-card-text {
+  padding: 1.5rem 1.2rem;
+  width: 100%;
+  background: #fff;
+}
+.why-image-card-text h4 {
+  color: #1a1778;
+  font-weight: 700;
+  margin-bottom: 10px;
+  font-size: 1.18em;
+}
+.why-image-card-text p {
+  color: #36344d;
+  font-size: 1.07em;
+  margin: 0;
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .home-about-row { flex-direction: column; }
+  .home-about-img-wrap { min-width: 260px; }
+  .home-about-statbox { left: 0; min-width: 220px; padding: 1rem 1rem; gap: 1.2rem;}
+}
+@media (max-width: 650px) {
+  .why-image-card-grid { grid-template-columns: 1fr; gap: 1.3rem; }
+  .feature-card { min-width: 95vw; }
+  .home-about-img { width: 99%; }
+}
+

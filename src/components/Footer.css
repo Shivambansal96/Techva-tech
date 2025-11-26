@@ -1,0 +1,45 @@
+.footer {
+  background: var(--dark);
+  color: #e3ebf9;
+  padding-top: 3rem;
+  padding-bottom: 1.5rem;
+}
+
+.footer h3,
+.footer h4 {
+  color: #fff;
+  margin-top: 0;
+  font-weight: 700;
+}
+
+.footer a {
+  color: #e3ebf9;
+  text-decoration: none;
+  transition: color 0.18s;
+}
+.footer a:hover {
+  color: var(--accent);
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer .container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 2.5rem;
+}
+
+.footer form input {
+  margin-bottom: 0.7rem;
+}
+
+@media (max-width: 800px) {
+  .footer .container {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
